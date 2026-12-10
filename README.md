@@ -12,8 +12,12 @@ Copy [etc/fd-replay/fd-replay.yml.example](https://github.com/decryptus/fd-repla
 
 ## Installation
 
+Use a Python 2.7 interpreter. Releases published on PyPI up to 0.0.14 do not
+declare this restriction, so pip running on Python 3 would install a package
+that cannot run.
+
 ```sh
-pip install fd-replay
+python2 -m pip install fd-replay
 ```
 
 ### Running daemon
