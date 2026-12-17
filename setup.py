@@ -24,7 +24,7 @@ setup(
     python_requires     = '<3',
     name                          = 'fd-replay',
     version                       = version,
-    description                   = 'fd-replay',
+    description                   = 'Replay live HTTP traffic into multiple test environments',
     author                        = 'Adrien Delle Cave',
     author_email                  = 'pypi@doowan.net',
     license                       = 'License GPL-2',
