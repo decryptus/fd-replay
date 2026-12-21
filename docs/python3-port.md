@@ -40,7 +40,10 @@ implementation milestone.
 ## Delivery state
 
 - [x] Preserve the repository and record the migration decision.
-- [x] Make the current Python 2 restriction explicit to installers and readers.
+- [x] Make the current Python 2 restriction explicit to readers and in the source
+  metadata (`python_requires='<3'`).
+- [ ] Python 2 restriction visible to installers: releases on PyPI up to 0.0.14 do
+  not declare it; it takes effect with the next published release.
 - [ ] Behavioural baseline and test discovery established.
 - [ ] Shared-library and external-adapter compatibility qualified.
 - [ ] Python 3 runtime port and integration tests complete.
